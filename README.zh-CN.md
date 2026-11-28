@@ -2,7 +2,7 @@
 
 <img src="assets/app-icon.png" width="96" alt="NUS 应用图标">
 
-<h1>CarbonCaptureMembraneProcessSimulator</h1>
+<h1>Carbon Capture Membrane Process Simulator</h1>
 
 <p><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
@@ -38,15 +38,15 @@
 <a id="downloads"></a>
 ## 软件下载
 
-**[打开 v1.2.1 发布页](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1)**  
+**[打开 v1.2.1 发布页](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/tag/v1.2.1)**  
 软件构建日期：**2026 年 11 月 27 日**
 
 | 平台 | 软件包 | 所需 MATLAB Runtime |
 | --- | --- | --- |
-| Windows x64 | [下载 Windows 版](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip) | **R2025b (25.2)，Update 6 或同一 R2025b 版本的更高更新** |
-| macOS Apple Silicon | [下载 Mac 版](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/CarbonCaptureSimulator_macOS_AppleSilicon_V1.2.1.zip) | **R2026b (26.2)，Update 1 或同一 R2026b 版本的更高更新** |
+| Windows x64 | [下载 Windows 版](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip) | **R2025b (25.2)，Update 6 或同一 R2025b 版本的更高更新** |
+| macOS Apple Silicon | [下载 Mac 版](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/CarbonCaptureSimulator_macOS_AppleSilicon_V1.2.1.zip) | **R2026b (26.2)，Update 1 或同一 R2026b 版本的更高更新** |
 
-[SHA-256 校验值](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/SHA256SUMS.txt) · [中文 SI 软件说明](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/SI_Software_Readme.zh-CN.txt) · [英文 SI 软件说明](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/SI_Software_Readme.txt)
+[SHA-256 校验值](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/SHA256SUMS.txt) · [中文 SI 软件说明](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/SI_Software_Readme.zh-CN.txt) · [英文 SI 软件说明](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/SI_Software_Readme.txt)
 
 请从 **[MathWorks 官方运行库下载页](https://www.mathworks.com/products/compiler/matlab-runtime.html)** 安装上表对应版本及架构的 MATLAB Runtime。运行库需单独下载；运行编译后的软件不需要 MATLAB 许可证。当前提供 Windows x64 和 Apple Silicon Mac 版本，未提供 Intel Mac 或 Linux 版本。
 
@@ -127,7 +127,7 @@ Get-FileHash .\CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip -Algorithm S
 引用本版本时，请使用固定的 **v1.2.1** 发布链接，注明操作平台和 MATLAB Runtime 版本，并随模拟结果保存导出的输入参数。[CITATION.cff](CITATION.cff) 提供软件引用元数据。
 
 > Jingyue Cheng, Sui Zhang. *Carbon Capture Membrane Process Simulator*, version V1.2.1.  
-> https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1
+> https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/tag/v1.2.1
 
 **SI 表述示例：**
 

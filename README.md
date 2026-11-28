@@ -2,11 +2,11 @@
 
 <img src="assets/app-icon.png" width="96" alt="NUS application icon">
 
-<h1>CarbonCaptureMembraneProcessSimulator</h1>
+<h1>Carbon Capture Membrane Process Simulator</h1>
 
 <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p><strong>Carbon Capture Membrane Process Simulator</strong></p>
+<p><strong>Single-stage hollow-fiber membrane simulation</strong></p>
 
 <p>Set the conditions · Run the simulation · Inspect the profiles · Export the results</p>
 
@@ -38,15 +38,15 @@ The application interface is in English. A separate [Chinese user guide](README.
 <a id="downloads"></a>
 ## Download
 
-**[Open release v1.2.1](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1)**  
+**[Open release v1.2.1](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/tag/v1.2.1)**  
 Application build date: **27 November 2026**
 
 | Platform | Application | Required MATLAB Runtime |
 | --- | --- | --- |
-| Windows x64 | [Download Windows ZIP](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip) | **R2025b (25.2), Update 6 or later within R2025b** |
-| macOS Apple Silicon | [Download macOS ZIP](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/CarbonCaptureSimulator_macOS_AppleSilicon_V1.2.1.zip) | **R2026b (26.2), Update 1 or later within R2026b** |
+| Windows x64 | [Download Windows ZIP](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip) | **R2025b (25.2), Update 6 or later within R2025b** |
+| macOS Apple Silicon | [Download macOS ZIP](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/CarbonCaptureSimulator_macOS_AppleSilicon_V1.2.1.zip) | **R2026b (26.2), Update 1 or later within R2026b** |
 
-[SHA-256 checksums](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/SHA256SUMS.txt) · [Supplementary software information](https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/download/v1.2.1/SI_Software_Readme.txt)
+[SHA-256 checksums](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/SHA256SUMS.txt) · [Supplementary software information](https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/download/v1.2.1/SI_Software_Readme.txt)
 
 Install the matching Runtime from the **[official MathWorks download page](https://www.mathworks.com/products/compiler/matlab-runtime.html)**. Runtime is downloaded separately; a MATLAB license is not required to run these compiled applications. The supplied builds support Windows x64 and Apple Silicon Macs; no Intel Mac or Linux build is provided.
 
@@ -127,7 +127,7 @@ The downloads contain compiled applications and user documentation. The editable
 Use the fixed **v1.2.1** release URL when citing this version. Report the platform and MATLAB Runtime version, and retain the exported inputs alongside simulation results. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 > Jingyue Cheng, Sui Zhang. *Carbon Capture Membrane Process Simulator*, version V1.2.1.  
-> https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1
+> https://github.com/Phil-cjy/Carbon-Capture-Membrane-Process-Simulator/releases/tag/v1.2.1
 
 **Suggested SI wording:**
 
