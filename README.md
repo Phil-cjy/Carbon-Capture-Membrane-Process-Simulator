@@ -2,11 +2,11 @@
 
 <img src="assets/app-icon.png" width="96" alt="NUS application icon">
 
-<h1>CarbonCaptureSimulator</h1>
+<h1>CarbonCaptureMembraneProcessSimulator</h1>
 
 <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p><strong>Single-Stage Hollow Fiber Carbon Capture Process Simulator</strong></p>
+<p><strong>Carbon Capture Membrane Process Simulator</strong></p>
 
 <p>Set the conditions · Run the simulation · Inspect the profiles · Export the results</p>
 
@@ -25,7 +25,7 @@
 </p>
 
 <p>National University of Singapore · Sui Zhang's Group<br>
-Author: Jingyue Cheng</p>
+Authors: Jingyue Cheng, Sui Zhang</p>
 
 </div>
 
@@ -126,11 +126,11 @@ The downloads contain compiled applications and user documentation. The editable
 
 Use the fixed **v1.2.1** release URL when citing this version. Report the platform and MATLAB Runtime version, and retain the exported inputs alongside simulation results. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
-> Jingyue Cheng. *Single-Stage Hollow Fiber Carbon Capture Process Simulator*, version V1.2.1.  
+> Jingyue Cheng, Sui Zhang. *Carbon Capture Membrane Process Simulator*, version V1.2.1.  
 > https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1
 
 **Suggested SI wording:**
 
-> The compiled Single-Stage Hollow Fiber Carbon Capture Process Simulator (V1.2.1) is available for Windows x64 and macOS Apple Silicon at the version-specific release link above. Installation requirements, a default numerical check, and file checksums accompany the software. Editable source code is not included.
+> The compiled Carbon Capture Membrane Process Simulator (V1.2.1) is available for Windows x64 and macOS Apple Silicon at the version-specific release link above. Installation requirements, a default numerical check, and file checksums accompany the software. Editable source code is not included.
 
 Model literature: Pan, C. Y. Gas separation by high-flux, asymmetric hollow-fiber membrane. *AIChE Journal* **32**, 2020–2027 (1986).

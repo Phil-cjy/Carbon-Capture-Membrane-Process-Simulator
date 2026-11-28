@@ -1,13 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite this software and its fixed v1.2.1 release URL when reporting results."
 type: software
-title: "Single-Stage Hollow Fiber Carbon Capture Process Simulator"
+title: "Carbon Capture Membrane Process Simulator"
 version: "1.2.1"
 date-released: "2026-11-28"
 url: "https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1"
 authors:
   - family-names: "Cheng"
     given-names: "Jingyue"
+    affiliation: "National University of Singapore"
+  - family-names: "Zhang"
+    given-names: "Sui"
     affiliation: "National University of Singapore"
 abstract: "Compiled desktop software for steady-state simulation of a single-stage hollow-fiber membrane carbon capture process, distributed for Windows x64 and macOS Apple Silicon."
 keywords:

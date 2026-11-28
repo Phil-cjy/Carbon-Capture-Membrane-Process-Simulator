@@ -2,11 +2,11 @@
 
 <img src="assets/app-icon.png" width="96" alt="NUS 应用图标">
 
-<h1>CarbonCaptureSimulator</h1>
+<h1>CarbonCaptureMembraneProcessSimulator</h1>
 
 <p><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-<p><strong>单级中空纤维膜碳捕集过程模拟器</strong></p>
+<p><strong>碳捕集膜过程模拟器</strong></p>
 
 <p>设置工况 · 运行模拟 · 查看分布 · 导出结果</p>
 
@@ -25,7 +25,7 @@
 </p>
 
 <p>新加坡国立大学 · Sui Zhang's Group<br>
-作者：Jingyue Cheng</p>
+作者：Jingyue Cheng, Sui Zhang</p>
 
 </div>
 
@@ -126,11 +126,11 @@ Get-FileHash .\CarbonCaptureSimulator_Windows_x64_V1.2.1_R2025b.zip -Algorithm S
 
 引用本版本时，请使用固定的 **v1.2.1** 发布链接，注明操作平台和 MATLAB Runtime 版本，并随模拟结果保存导出的输入参数。[CITATION.cff](CITATION.cff) 提供软件引用元数据。
 
-> Jingyue Cheng. *Single-Stage Hollow Fiber Carbon Capture Process Simulator*, version V1.2.1.  
+> Jingyue Cheng, Sui Zhang. *Carbon Capture Membrane Process Simulator*, version V1.2.1.  
 > https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1
 
 **SI 表述示例：**
 
-> 单级中空纤维膜碳捕集过程模拟器 V1.2.1 的 Windows x64 与 macOS Apple Silicon 编译版本可通过上述固定版本链接获取。软件随附安装要求、默认工况参考结果及文件校验值，不包含可编辑源码。
+> 碳捕集膜过程模拟器 V1.2.1 的 Windows x64 与 macOS Apple Silicon 编译版本可通过上述固定版本链接获取。软件随附安装要求、默认工况参考结果及文件校验值，不包含可编辑源码。
 
 模型文献：Pan, C. Y. Gas separation by high-flux, asymmetric hollow-fiber membrane. *AIChE Journal* **32**, 2020–2027 (1986)。
