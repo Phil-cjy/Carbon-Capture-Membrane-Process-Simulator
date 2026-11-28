@@ -1,7 +1,10 @@
-# Only these public documentation files belong in this repository.
+# Only reviewed public documentation and the application icon are tracked.
 /*
 !/.gitignore
 !/README.md
 !/CITATION.cff
+!/assets/
+/assets/*
+!/assets/app-icon.png
 
-# Application ZIPs and checksums are attached to GitHub Releases separately.
+# Software ZIPs and checksums are attached to Releases separately.

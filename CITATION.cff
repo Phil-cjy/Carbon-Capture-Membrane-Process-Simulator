@@ -3,6 +3,7 @@ message: "Please cite this software and its fixed v1.2.1 release URL when report
 type: software
 title: "Single-Stage Hollow Fiber Carbon Capture Process Simulator"
 version: "1.2.1"
+date-released: "2026-11-28"
 url: "https://github.com/Phil-cjy/CarbonCaptureSimulator/releases/tag/v1.2.1"
 authors:
   - family-names: "Cheng"
