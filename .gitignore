@@ -1,0 +1,7 @@
+# Only these public documentation files belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/CITATION.cff
+
+# Application ZIPs and checksums are attached to GitHub Releases separately.
