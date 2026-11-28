@@ -35,6 +35,11 @@ A desktop application for exploring steady-state carbon capture in a single-stag
 
 The application interface is in English. A separate [Chinese user guide](README.zh-CN.md) is available.
 
+<p align="center">
+<img src="assets/application-interface.png" width="1320" alt="V1.2.1 application interface showing the default simulation results">
+<br><sub>Application interface with default simulation results (V1.2.1).</sub>
+</p>
+
 <a id="downloads"></a>
 ## Download
 

@@ -7,5 +7,6 @@
 !/assets/
 /assets/*
 !/assets/app-icon.png
+!/assets/application-interface.png
 
 # Software ZIPs and checksums are attached to Releases separately.

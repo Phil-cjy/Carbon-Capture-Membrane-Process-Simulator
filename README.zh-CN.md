@@ -35,6 +35,11 @@
 
 软件界面为英文。本页为中文使用说明；[点击返回英文首页](README.md)。
 
+<p align="center">
+<img src="assets/application-interface.png" width="1320" alt="V1.2.1 软件界面及默认工况模拟结果">
+<br><sub>V1.2.1 默认工况模拟结果界面。</sub>
+</p>
+
 <a id="downloads"></a>
 ## 软件下载
 
